@@ -12,6 +12,8 @@ Todas las versiones: [Releases](https://github.com/WAFFCA/kmaron-utils-releases/
 
 ![Editor de video](capturas/editar.png)
 
+**[Guía de uso](GUIA.md):** cómo empezar, qué hace cada sección, atajos y comandos.
+
 ## Qué hace
 
 - **Grabar:** pantalla, ventana, una zona o solo tu voz, con el sonido del equipo, el micrófono y tu cámara en una burbuja. También guarda solo los últimos segundos.
