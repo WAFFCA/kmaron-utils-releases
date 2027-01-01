@@ -1,0 +1,26 @@
+{
+  "platform": "windows",
+  "versionName": "1.0.0",
+  "tag": "v1.0.0",
+  "releasedAt": "2027-01-01T03:51:24.934Z",
+  "mandatory": false,
+  "changelog": [
+    "Graba la pantalla, una ventana, una zona o solo tu voz, con sonido del equipo y micrófono.",
+    "Pon tu cámara en una burbuja y guarda solo los últimos segundos cuando pase algo bueno.",
+    "Edita videos: cortar, unir, transiciones, acercamientos, textos, música, fondo verde y marca de agua.",
+    "Subtítulos escritos solos en tu equipo, que puedes corregir y guardar en .srt.",
+    "Tapa caras, chats o contraseñas; la zona tapada sigue lo que se mueve.",
+    "Quita los silencios y limpia la voz con un clic.",
+    "Exporta con la tarjeta gráfica y saca a la vez versiones para YouTube, TikTok, Instagram y WhatsApp.",
+    "Capturas de pantalla con flechas, recuadros, texto, zonas tapadas y recorte.",
+    "Útiles: unir y partir sin perder calidad, marca en muchos archivos, video con ondas y recorte vertical.",
+    "Convierte video, sonido e imágenes, y crea lienzos para tus miniaturas.",
+    "Se actualiza sola desde la propia aplicación."
+  ],
+  "arch": "x64",
+  "fileName": "KmaronUtils-v1.0.0-Windows-setup.exe",
+  "url": "https://github.com/WAFFCA/kmaron-utils-releases/releases/download/v1.0.0/KmaronUtils-v1.0.0-Windows-setup.exe",
+  "sha256": "e66dd9991160e524e7364bcd713cb4d6f1f73bd5a19a11a01d30c4fef30df28c",
+  "sizeBytes": 116746698,
+  "sizeHuman": "111.34 MB"
+}
