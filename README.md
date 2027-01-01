@@ -1,18 +1,19 @@
-# <img src="icono.png" width="40" alt=""> KmaronUtils
+<p align="center">
+  <img src="capturas/portada.png" alt="KmaronUtils: graba la pantalla, edita videos, convierte archivos y crea miniaturas" width="100%" />
+</p>
 
-Graba la pantalla, edita videos, convierte archivos y crea lienzos, todo en una sola aplicación para Windows. Trabaja en tu equipo: tus videos no se suben a ningún sitio.
+<p align="center">
+  <a href="https://github.com/WAFFCA/kmaron-utils-releases/releases/download/v1.1.0/KmaronUtils-v1.1.0-Windows-setup.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-7c5cd6?style=for-the-badge" /></a>
+  <img alt="Versión 1.1.0" src="https://img.shields.io/badge/versi%C3%B3n-1.1.0-26322d?style=for-the-badge" />
+</p>
 
-## Descarga
+<p align="center">
+  <a href="GUIA.md">Guía de uso</a> ·
+  <a href="https://github.com/WAFFCA/kmaron-utils-releases/releases">Todas las versiones</a> ·
+  <a href="https://github.com/WAFFCA/kmaron-releases">Kmaron</a>
+</p>
 
-| Sistema | Archivo | Tamaño | |
-| :--- | :--- | :---: | :---: |
-| Windows 10/11 (x64) | `KmaronUtils-v1.0.0-Windows-setup.exe` | 111 MB | [Descargar](https://github.com/WAFFCA/kmaron-utils-releases/releases/download/v1.0.0/KmaronUtils-v1.0.0-Windows-setup.exe) |
-
-Todas las versiones: [Releases](https://github.com/WAFFCA/kmaron-utils-releases/releases)
-
-![Editor de video](capturas/editar.png)
-
-**[Guía de uso](GUIA.md):** cómo empezar, qué hace cada sección, atajos y comandos.
+Todo ocurre en tu equipo: tus videos no se suben a ningún sitio. Para Windows 10 y 11 (x64), 112 MB.
 
 ## Qué hace
 
@@ -22,6 +23,9 @@ Todas las versiones: [Releases](https://github.com/WAFFCA/kmaron-utils-releases/
 - **Convertir:** video, sonido e imágenes.
 - **Útiles:** unir y partir sin perder calidad, marca de agua en muchos archivos, video con ondas, formato vertical y voz más limpia.
 - **Lienzos:** miniaturas y carteles.
+- **Comandos e IA:** convertir, cortar, unir, subtitular y más con órdenes cortas, como `ku convertir video.mov mp4`, o desde una IA por MCP. Está en la [guía](GUIA.md).
+
+En español, inglés y portugués.
 
 | Grabar | Útiles |
 | :---: | :---: |
@@ -40,10 +44,10 @@ Atajos mientras está abierta: `Ctrl+Mayús+F7` captura, `F8` pausa, `F9` graba 
 ## Comprobar la descarga
 
 ```powershell
-Get-FileHash .\KmaronUtils-v1.0.0-Windows-setup.exe
+Get-FileHash .\KmaronUtils-v1.1.0-Windows-setup.exe
 ```
 
-El resultado tiene que ser el de [`checksums/v1.0.0.txt`](checksums/v1.0.0.txt).
+El resultado tiene que ser el de [`checksums/v1.1.0.txt`](checksums/v1.1.0.txt).
 
 ## Software de terceros
 

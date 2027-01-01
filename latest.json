@@ -1,26 +1,21 @@
 {
   "platform": "windows",
-  "versionName": "1.0.0",
-  "tag": "v1.0.0",
-  "releasedAt": "2027-01-01T03:51:24.934Z",
+  "versionName": "1.1.0",
+  "tag": "v1.1.0",
+  "releasedAt": "2027-01-01T11:22:06.995Z",
   "mandatory": false,
   "changelog": [
-    "Graba la pantalla, una ventana, una zona o solo tu voz, con sonido del equipo y micrófono.",
-    "Pon tu cámara en una burbuja y guarda solo los últimos segundos cuando pase algo bueno.",
-    "Edita videos: cortar, unir, transiciones, acercamientos, textos, música, fondo verde y marca de agua.",
-    "Subtítulos escritos solos en tu equipo, que puedes corregir y guardar en .srt.",
-    "Tapa caras, chats o contraseñas; la zona tapada sigue lo que se mueve.",
-    "Quita los silencios y limpia la voz con un clic.",
-    "Exporta con la tarjeta gráfica y saca a la vez versiones para YouTube, TikTok, Instagram y WhatsApp.",
-    "Capturas de pantalla con flechas, recuadros, texto, zonas tapadas y recorte.",
-    "Útiles: unir y partir sin perder calidad, marca en muchos archivos, video con ondas y recorte vertical.",
-    "Convierte video, sonido e imágenes, y crea lienzos para tus miniaturas.",
-    "Se actualiza sola desde la propia aplicación."
+    "Ajustes: versión y novedades, buscar actualizaciones, carpeta de lo exportado, espacio y atajos.",
+    "Guía dentro de Ajustes: qué hace cada sección, los comandos para copiar y cómo conectar una IA.",
+    "La aplicación también en inglés y portugués.",
+    "Órdenes cortas: «ku convertir video.mov mp4», cortar, unir, quitar silencios, subtitular, miniaturas y más, para usarla desde un script.",
+    "Las IAs pueden usarla: en Ajustes hay un botón que copia lo necesario para conectarlas.",
+    "Arreglo: partir un video que solo tiene un punto de corte avisaba de que estaba listo sin haberlo partido."
   ],
   "arch": "x64",
-  "fileName": "KmaronUtils-v1.0.0-Windows-setup.exe",
-  "url": "https://github.com/WAFFCA/kmaron-utils-releases/releases/download/v1.0.0/KmaronUtils-v1.0.0-Windows-setup.exe",
-  "sha256": "e66dd9991160e524e7364bcd713cb4d6f1f73bd5a19a11a01d30c4fef30df28c",
-  "sizeBytes": 116746698,
-  "sizeHuman": "111.34 MB"
+  "fileName": "KmaronUtils-v1.1.0-Windows-setup.exe",
+  "url": "https://github.com/WAFFCA/kmaron-utils-releases/releases/download/v1.1.0/KmaronUtils-v1.1.0-Windows-setup.exe",
+  "sha256": "1a1b456f88693617d3c87ff252e8da9e43e1ecc44df04c9b0c8118cf498d70cd",
+  "sizeBytes": 117126580,
+  "sizeHuman": "111.70 MB"
 }
